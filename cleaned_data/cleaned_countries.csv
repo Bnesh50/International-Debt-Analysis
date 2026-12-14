@@ -1,0 +1,121 @@
+country_code,country_name,long_name,region,income_group,lending_category,currency_unit
+AFG,Afghanistan,Islamic State of Afghanistan,Middle East & North Africa,Low income,IDA,Afghan afghani
+ALB,Albania,Republic of Albania,Europe & Central Asia,Upper middle income,IBRD,Albanian lek
+DZA,Algeria,People's Democratic Republic of Algeria,Middle East & North Africa,Upper middle income,IBRD,Algerian dinar
+AGO,Angola,People's Republic of Angola,Sub-Saharan Africa,Lower middle income,IBRD,Angolan kwanza
+ARG,Argentina,Argentine Republic,Latin America & Caribbean,Upper middle income,IBRD,Argentine peso
+ARM,Armenia,Republic of Armenia,Europe & Central Asia,Upper middle income,IBRD,Armenian dram
+AZE,Azerbaijan,Republic of Azerbaijan,Europe & Central Asia,Upper middle income,IBRD,New Azeri manat
+BGD,Bangladesh,People's Republic of Bangladesh,South Asia,Lower middle income,IDA,Bangladeshi taka
+BLR,Belarus,Republic of Belarus,Europe & Central Asia,Upper middle income,IBRD,Belarusian rubel
+BLZ,Belize,Belize,Latin America & Caribbean,Upper middle income,Blend,Belize dollar
+BEN,Benin,Republic of Benin,Sub-Saharan Africa,Lower middle income,IDA,West African CFA franc
+BTN,Bhutan,Kingdom of Bhutan,South Asia,Lower middle income,IDA,Bhutanese ngultrum
+BOL,"Bolivia, Plurinational State of",Plurinational State of Bolivia,Latin America & Caribbean,Lower middle income,IBRD,Bolivian Boliviano
+BIH,Bosnia and Herzegovina,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,IBRD,Bosnia and Herzegovina convertible mark
+BWA,Botswana,Republic of Botswana,Sub-Saharan Africa,Upper middle income,IBRD,Botswana pula
+BRA,Brazil,Federative Republic of Brazil,Latin America & Caribbean,Upper middle income,IBRD,Brazilian real
+BFA,Burkina Faso,Burkina Faso,Sub-Saharan Africa,Low income,IDA,West African CFA franc
+BDI,Burundi,Republic of Burundi,Sub-Saharan Africa,Low income,IDA,Burundi franc
+CPV,Cabo Verde,Republic of Cabo Verde,Sub-Saharan Africa,Upper middle income,Blend,Cabo Verde escudo
+KHM,Cambodia,Kingdom of Cambodia,East Asia & Pacific,Lower middle income,IDA,Cambodian riel
+CMR,Cameroon,Republic of Cameroon,Sub-Saharan Africa,Lower middle income,Blend,Central African CFA franc
+CAF,Central African Republic,Central African Republic,Sub-Saharan Africa,Low income,IDA,Central African CFA franc
+TCD,Chad,Republic of Chad,Sub-Saharan Africa,Low income,IDA,Central African CFA franc
+CHN,China,People's Republic of China,East Asia & Pacific,Upper middle income,IBRD,Chinese yuan
+COL,Colombia,Republic of Colombia,Latin America & Caribbean,Upper middle income,IBRD,Colombian peso
+COM,Comoros,Union of the Comoros,Sub-Saharan Africa,Lower middle income,IDA,Comorian franc
+COD,"Congo, Democratic Republic of",Democratic Republic of the Congo,Sub-Saharan Africa,Low income,IDA,Congolese franc
+COG,"Congo, Republic of",Republic of Congo,Sub-Saharan Africa,Lower middle income,Blend,Central African CFA franc
+CIV,Côte d'Ivoire,Republic of Côte d'Ivoire,Sub-Saharan Africa,Lower middle income,Blend,West African CFA franc
+DJI,Djibouti,Republic of Djibouti,Middle East & North Africa,Lower middle income,IDA,Djibouti franc
+DMA,Dominica,Commonwealth of Dominica,Latin America & Caribbean,Upper middle income,Blend,East Caribbean dollar
+DOM,Dominican Republic,Dominican Republic,Latin America & Caribbean,Upper middle income,IBRD,Dominican peso
+ECU,Ecuador,Republic of Ecuador,Latin America & Caribbean,Upper middle income,IBRD,U.S. dollar
+EGY,"Egypt, Arab Republic of",Arab Republic of Egypt,Middle East & North Africa,Lower middle income,IBRD,Egyptian pound
+SLV,El Salvador,Republic of El Salvador,Latin America & Caribbean,Upper middle income,IBRD,U.S. dollar
+GNQ,Equatorial Guinea,Republic of Equatorial Guinea,Sub-Saharan Africa,Upper middle income,IBRD,Central African CFA franc
+ERI,Eritrea,State of Eritrea,Sub-Saharan Africa,Low income,IDA,Eritrean nakfa
+SWZ,Eswatini,Kingdom of Eswatini,Sub-Saharan Africa,Lower middle income,Blend,Swazi lilangeni
+ETH,Ethiopia,Federal Democratic Republic of Ethiopia,Sub-Saharan Africa,,IDA,Ethiopian birr
+FJI,Fiji,Republic of Fiji,East Asia & Pacific,Upper middle income,Blend,Fijian dollar
+GAB,Gabon,Gabonese Republic,Sub-Saharan Africa,Upper middle income,IBRD,Central African CFA franc
+GMB,"Gambia, The",Republic of The Gambia,Sub-Saharan Africa,Low income,IDA,Gambian dalasi
+GEO,Georgia,Georgia,Europe & Central Asia,Upper middle income,IBRD,Georgian lari
+GHA,Ghana,Republic of Ghana,Sub-Saharan Africa,Lower middle income,IDA,New Ghanaian cedi
+GRD,Grenada,Grenada,Latin America & Caribbean,Upper middle income,Blend,East Caribbean dollar
+GTM,Guatemala,Republic of Guatemala,Latin America & Caribbean,Upper middle income,IBRD,Guatemalan quetzal
+GIN,Guinea,Republic of Guinea,Sub-Saharan Africa,Lower middle income,IDA,Guinean franc
+GNB,Guinea-Bissau,Republic of Guinea-Bissau,Sub-Saharan Africa,Low income,IDA,West African CFA franc
+GUY,Guyana,Co-operative Republic of Guyana,Latin America & Caribbean,High income,IDA,Guyana dollar
+HTI,Haiti,Republic of Haiti,Latin America & Caribbean,Lower middle income,IDA,Haitian gourde
+HND,Honduras,Republic of Honduras,Latin America & Caribbean,Lower middle income,IDA,Honduran lempira
+IND,India,Republic of India,South Asia,Lower middle income,IBRD,Indian rupee
+IDN,Indonesia,Republic of Indonesia,East Asia & Pacific,Upper middle income,IBRD,Indonesian rupiah
+IRN,"Iran, Islamic Republic of",Islamic Republic of Iran,Middle East & North Africa,Upper middle income,IBRD,Iranian rial
+IRQ,Iraq,Republic of Iraq,Middle East & North Africa,Upper middle income,IBRD,Iraqi dinar
+JAM,Jamaica,Jamaica,Latin America & Caribbean,Upper middle income,IBRD,Jamaican dollar
+JOR,Jordan,Hashemite Kingdom of Jordan,Middle East & North Africa,Lower middle income,IBRD,Jordanian dinar
+KAZ,Kazakhstan,Republic of Kazakhstan,Europe & Central Asia,Upper middle income,IBRD,Kazakh tenge
+KEN,Kenya,Republic of Kenya,Sub-Saharan Africa,Lower middle income,Blend,Kenyan shilling
+XKX,Kosovo,Republic of Kosovo,Europe & Central Asia,Upper middle income,IDA,Euro
+KGZ,Kyrgyz Republic,Kyrgyz Republic,Europe & Central Asia,Lower middle income,IDA,Kyrgyz som
+LAO,Lao PDR,Lao People's Democratic Republic,East Asia & Pacific,Lower middle income,IDA,Lao kip
+LBN,Lebanon,Lebanese Republic,Middle East & North Africa,Lower middle income,IBRD,Lebanese pound
+LSO,Lesotho,Kingdom of Lesotho,Sub-Saharan Africa,Lower middle income,IDA,Lesotho loti
+LBR,Liberia,Republic of Liberia,Sub-Saharan Africa,Low income,IDA,Liberian dollar
+MDG,Madagascar,Republic of Madagascar,Sub-Saharan Africa,Low income,IDA,Malagasy ariary
+MWI,Malawi,Republic of Malawi,Sub-Saharan Africa,Low income,IDA,Malawi kwacha
+MDV,Maldives,Republic of Maldives,South Asia,Upper middle income,IDA,Maldivian rufiyaa
+MLI,Mali,Republic of Mali,Sub-Saharan Africa,Low income,IDA,West African CFA franc
+MRT,Mauritania,Islamic Republic of Mauritania,Sub-Saharan Africa,Lower middle income,IDA,Mauritanian ouguiya
+MUS,Mauritius,Republic of Mauritius,Sub-Saharan Africa,Upper middle income,IBRD,Mauritian rupee
+MEX,Mexico,United Mexican States,Latin America & Caribbean,Upper middle income,IBRD,Mexican peso
+MDA,Moldova,Republic of Moldova,Europe & Central Asia,Upper middle income,IBRD,Moldovan leu
+MNG,Mongolia,Mongolia,East Asia & Pacific,Upper middle income,IBRD,Mongolian tugrik
+MNE,Montenegro,Montenegro,Europe & Central Asia,Upper middle income,IBRD,Euro
+MAR,Morocco,Kingdom of Morocco,Middle East & North Africa,Lower middle income,IBRD,Moroccan dirham
+MOZ,Mozambique,Republic of Mozambique,Sub-Saharan Africa,Low income,IDA,New Mozambican metical
+MMR,Myanmar,Republic of the Union of Myanmar,East Asia & Pacific,Lower middle income,IDA,Myanmar kyat
+NPL,Nepal,Nepal,South Asia,Lower middle income,IDA,Nepalese rupee
+NIC,Nicaragua,Republic of Nicaragua,Latin America & Caribbean,Lower middle income,IDA,Nicaraguan gold cordoba
+NER,Niger,Republic of Niger,Sub-Saharan Africa,Low income,IDA,West African CFA franc
+NGA,Nigeria,Federal Republic of Nigeria,Sub-Saharan Africa,Lower middle income,Blend,Nigerian naira
+MKD,North Macedonia,Republic of North Macedonia,Europe & Central Asia,Upper middle income,IBRD,Macedonian denar
+PAK,Pakistan,Islamic Republic of Pakistan,Middle East & North Africa,Lower middle income,Blend,Pakistani rupee
+PNG,Papua New Guinea,The Independent State of Papua New Guinea,East Asia & Pacific,Lower middle income,Blend,Papua New Guinea kina
+PRY,Paraguay,Republic of Paraguay,Latin America & Caribbean,Upper middle income,IBRD,Paraguayan guarani
+PER,Peru,Republic of Peru,Latin America & Caribbean,Upper middle income,IBRD,Peruvian new sol
+PHL,Philippines,Republic of the Philippines,East Asia & Pacific,Lower middle income,IBRD,Philippine peso
+RWA,Rwanda,Republic of Rwanda,Sub-Saharan Africa,Low income,IDA,Rwandan franc
+WSM,Samoa,Independent State of Samoa,East Asia & Pacific,Upper middle income,IDA,Samoan tala
+STP,São Tomé and Principe,Democratic Republic of São Tomé and Principe,Sub-Saharan Africa,Lower middle income,IDA,São Tomé and Principe dobra
+SEN,Senegal,Republic of Senegal,Sub-Saharan Africa,Lower middle income,IDA,West African CFA franc
+SRB,Serbia,Republic of Serbia,Europe & Central Asia,Upper middle income,IBRD,New Serbian dinar
+SLE,Sierra Leone,Republic of Sierra Leone,Sub-Saharan Africa,Low income,IDA,Sierra Leonean leone
+SLB,Solomon Islands,Solomon Islands,East Asia & Pacific,Lower middle income,IDA,Solomon Islands dollar
+SOM,"Somalia, Fed. Rep.",Federal Republic of Somalia,Sub-Saharan Africa,Low income,IDA,Somali shilling
+ZAF,South Africa,Republic of South Africa,Sub-Saharan Africa,Upper middle income,IBRD,South African rand
+LKA,Sri Lanka,Democratic Socialist Republic of Sri Lanka,South Asia,Lower middle income,IDA,Sri Lankan rupee
+LCA,St. Lucia,St. Lucia,Latin America & Caribbean,Upper middle income,Blend,East Caribbean dollar
+VCT,St. Vincent and the Grenadines,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,Blend,East Caribbean dollar
+SDN,Sudan,Republic of the Sudan,Sub-Saharan Africa,Low income,IDA,Sudanese pound
+SUR,Suriname,Republic of Suriname,Latin America & Caribbean,Upper middle income,Blend,Suriname dollar
+SYR,Syrian Arab Republic,Syrian Arab Republic,Middle East & North Africa,Low income,IDA,Syrian pound
+TJK,Tajikistan,Republic of Tajikistan,Europe & Central Asia,Lower middle income,IDA,Tajik somoni
+TZA,Tanzania,United Republic of Tanzania,Sub-Saharan Africa,Lower middle income,IDA,Tanzanian shilling
+THA,Thailand,Kingdom of Thailand,East Asia & Pacific,Upper middle income,IBRD,Thai baht
+TLS,Timor-Leste,Democratic Republic of Timor-Leste,East Asia & Pacific,Lower middle income,Blend,U.S. dollar
+TGO,Togo,Republic of Togo,Sub-Saharan Africa,Low income,IDA,West African CFA franc
+TON,Tonga,Kingdom of Tonga,East Asia & Pacific,Upper middle income,IDA,Tongan pa'anga
+TUN,Tunisia,Republic of Tunisia,Middle East & North Africa,Lower middle income,IBRD,Tunisian dinar
+TUR,Türkiye,Republic of Türkiye,Europe & Central Asia,Upper middle income,IBRD,New Turkish lira
+TKM,Turkmenistan,Turkmenistan,Europe & Central Asia,Upper middle income,IBRD,New Turkmen manat
+UGA,Uganda,Republic of Uganda,Sub-Saharan Africa,Low income,IDA,Ugandan shilling
+UKR,Ukraine,Ukraine,Europe & Central Asia,Upper middle income,IBRD,Ukrainian hryvnia
+UZB,Uzbekistan,Republic of Uzbekistan,Europe & Central Asia,Lower middle income,Blend,Uzbek som
+VUT,Vanuatu,Republic of Vanuatu,East Asia & Pacific,Lower middle income,IDA,Vanuatu vatu
+VNM,Viet Nam,Socialist Republic of Viet Nam,East Asia & Pacific,Lower middle income,IBRD,Vietnamese dong
+YEM,"Yemen, Republic of",Republic of Yemen,Middle East & North Africa,Low income,IDA,Yemeni rial
+ZMB,Zambia,Republic of Zambia,Sub-Saharan Africa,Lower middle income,IDA,New Zambian kwacha
+ZWE,Zimbabwe,Republic of Zimbabwe,Sub-Saharan Africa,Lower middle income,Blend,Zimbabwean Zimbabwe Gold
